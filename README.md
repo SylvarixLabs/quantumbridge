@@ -70,3 +70,5 @@ are maintained by their respective publishers.
 ## Development credits
 
 SylvarixLabs led the project and tested it on the JBL Quantum 950 hardware. OpenAI Codex (AI) helped write, debug, and package the software.
+
+AI coding assistant: [OpenAI Codex on GitHub](https://github.com/codex).

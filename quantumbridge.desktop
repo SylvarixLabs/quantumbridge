@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=QuantumBridge
+Comment=Manage JBL Quantum 950 headset controls
+Exec=/usr/bin/python3 @PANEL_PATH@
+Icon=audio-headphones
+Terminal=false
+Categories=AudioVideo;Audio;
+StartupNotify=false

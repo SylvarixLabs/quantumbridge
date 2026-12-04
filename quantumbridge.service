@@ -1,0 +1,21 @@
+[Unit]
+Description=QuantumBridge JBL Quantum 950 controls
+PartOf=graphical-session.target
+After=pipewire-pulse.service wireplumber.service
+StartLimitIntervalSec=60
+StartLimitBurst=5
+
+[Service]
+Type=exec
+ExecStart=/usr/bin/python3 %h/.local/share/quantumbridge/quantumbridge.py
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=12
+KillMode=mixed
+Environment=PYTHONUNBUFFERED=1
+UMask=0077
+NoNewPrivileges=yes
+PrivateTmp=yes
+
+[Install]
+WantedBy=graphical-session.target

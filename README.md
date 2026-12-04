@@ -66,3 +66,7 @@ The receiver host-presence poll was documented by Holger Milz in [MyJBxHeadsetCo
 QuantumBridge is available under the [MIT License](LICENSE). Official builds
 will be listed on this repository’s Releases page. Forks and third-party builds
 are maintained by their respective publishers.
+
+## Development credits
+
+SylvarixLabs led the project and tested it on the JBL Quantum 950 hardware. OpenAI Codex (AI) helped write, debug, and package the software.
